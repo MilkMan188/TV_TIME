@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Assets/tenna_dance.gif</file>
+        <file>Assets/tenna_t_pose.gif</file>
+    </qresource>
+</RCC>
